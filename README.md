@@ -1,4 +1,4 @@
-# BW8 Insights Hub
+# Orbit Insights Hub
 
 > Plataforma moderna de analytics operacional para agências e empresas.
 
@@ -6,7 +6,7 @@
 
 # Sobre o Projeto
 
-O **BW8 Insights Hub** é uma plataforma desenvolvida para centralizar métricas, dashboards, metas e integrações em uma experiência moderna, organizada e operacional.
+O **Orbit Insights Hub** é uma plataforma desenvolvida para centralizar métricas, dashboards, metas e integrações em uma experiência moderna, organizada e operacional.
 
 O projeto nasceu da necessidade real de resolver problemas comuns em agências e empresas:
 
@@ -19,7 +19,7 @@ O projeto nasceu da necessidade real de resolver problemas comuns em agências e
 
 O objetivo da plataforma é entregar:
 
-# analytics operacional simples, moderno e colaborativo.
+**analytics operacional simples, moderno e colaborativo.**
 
 ---
 
@@ -47,9 +47,9 @@ Isso gera diversos problemas:
 
 # Nossa Proposta
 
-O BW8 Insights Hub busca preencher um espaço pouco explorado no mercado brasileiro:
+O **Orbit Insights Hub** busca preencher um espaço pouco explorado no mercado brasileiro:
 
-# plataformas modernas de analytics operacional com foco em UX e colaboração agência + cliente.
+**plataformas modernas de analytics operacional com foco em UX e colaboração agência + cliente.**
 
 Enquanto muitas ferramentas focam em:
 
@@ -58,7 +58,7 @@ Enquanto muitas ferramentas focam em:
 - visualizações difíceis
 - experiência pouco amigável
 
-o BW8 Insights Hub foca em:
+o **Orbit Insights Hub** foca em:
 
 - simplicidade
 - organização
@@ -103,7 +103,7 @@ Grande parte das soluções atuais ainda depende de:
 - planilhas desorganizadas
 - relatórios manuais
 
-O BW8 Insights Hub busca justamente elevar esse padrão.
+O **Orbit Insights Hub** busca justamente elevar esse padrão.
 
 ---
 
@@ -187,15 +187,13 @@ Cada cliente/agência poderá possuir:
 - cores personalizadas
 - identidade visual própria
 
-
+---
 
 # Objetivo de Longo Prazo
 
-Transformar o **BW8 Insights Hub** em:
+Transformar o **Orbit Insights Hub** em:
 
-# uma plataforma operacional analytics moderna e escalável
-
-unindo:
+**uma plataforma operacional analytics moderna e escalável** unindo:
 
 - dashboards
 - métricas
@@ -219,5 +217,3 @@ em um único ecossistema.
 
 - 2 Desenvolvedores Full Stack Junior
 - 1 Desenvolvedor Full Stack Pleno
-
----
